@@ -1,0 +1,1980 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070709" />
+    <title>Central Fashion Lombok — Official Links</title>
+    <meta
+      name="description"
+      content="Official Linktree Central Fashion Lombok. Temukan koleksi fashion terbaru kami di Instagram, TikTok, Facebook, atau hubungi Admin WhatsApp kami."
+    />
+
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* ==========================================================================
+       DESIGN TOKENS — Derived from Central Fashion Lombok (CFL) Logo
+       Palette: Obsidian Black (#070709), Crimson Red (#E30613), Pure White (#FFFFFF)
+       ========================================================================== */
+      :root {
+        --cfl-red: #e30613;
+        --cfl-red-bright: #ff1e2d;
+        --cfl-red-deep: #a8040e;
+        --cfl-red-glow: rgba(227, 6, 19, 0.28);
+        --cfl-red-soft: rgba(227, 6, 19, 0.12);
+
+        --bg-base: #070709;
+        --bg-elevated: rgba(18, 18, 22, 0.82);
+        --bg-card: rgba(22, 22, 27, 0.78);
+        --bg-card-hover: rgba(30, 30, 37, 0.94);
+        --bg-pill: rgba(255, 255, 255, 0.06);
+
+        --text-primary: #ffffff;
+        --text-secondary: #b4b4be;
+        --text-muted: #7b7b87;
+
+        --border-subtle: rgba(255, 255, 255, 0.09);
+        --border-hover: rgba(227, 6, 19, 0.55);
+        --grid-line: rgba(255, 255, 255, 0.03);
+
+        --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+        --shadow-glow: 0 14px 36px -8px rgba(227, 6, 19, 0.34);
+
+        --radius-xl: 24px;
+        --radius-lg: 18px;
+        --radius-md: 14px;
+        --radius-full: 9999px;
+
+        --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+        --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+        --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      /* Optional Editorial Light Theme (toggleable via top button) */
+      html[data-theme="light"] {
+        --bg-base: #f7f5f4;
+        --bg-elevated: rgba(255, 255, 255, 0.9);
+        --bg-card: rgba(255, 255, 255, 0.92);
+        --bg-card-hover: #ffffff;
+        --bg-pill: rgba(15, 15, 18, 0.06);
+
+        --text-primary: #0d0d10;
+        --text-secondary: #4a4a55;
+        --text-muted: #787885;
+
+        --border-subtle: rgba(15, 15, 18, 0.1);
+        --border-hover: rgba(227, 6, 19, 0.65);
+        --grid-line: rgba(15, 15, 18, 0.035);
+
+        --shadow-card: 0 10px 28px -12px rgba(15, 15, 18, 0.14);
+        --shadow-glow: 0 14px 32px -10px rgba(227, 6, 19, 0.25);
+      }
+
+      /* ==========================================================================
+       RESET & BASE
+       ========================================================================== */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      body {
+        min-height: 100dvh;
+        font-family: var(--font-body);
+        background-color: var(--bg-base);
+        color: var(--text-primary);
+        line-height: 1.5;
+        overflow-x: hidden;
+        transition:
+          background-color 0.35s var(--ease-spring),
+          color 0.35s var(--ease-spring);
+        position: relative;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font: inherit;
+        color: inherit;
+        background: none;
+        border: none;
+        cursor: pointer;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      /* ==========================================================================
+       AMBIENT EDITORIAL BACKDROP
+       ========================================================================== */
+      .backdrop {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        overflow: hidden;
+      }
+
+      .backdrop__grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+          linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+        background-size: 40px 40px;
+        mask-image: radial-gradient(
+          circle at 50% 25%,
+          black 20%,
+          transparent 78%
+        );
+        -webkit-mask-image: radial-gradient(
+          circle at 50% 25%,
+          black 20%,
+          transparent 78%
+        );
+      }
+
+      .backdrop__orb {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(85px);
+        opacity: 0.55;
+        animation: floatOrb 12s ease-in-out infinite alternate;
+      }
+
+      .backdrop__orb--top {
+        width: min(460px, 85vw);
+        height: min(460px, 85vw);
+        top: -160px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: radial-gradient(
+          circle,
+          var(--cfl-red-glow) 0%,
+          transparent 70%
+        );
+      }
+
+      .backdrop__orb--bottom {
+        width: min(360px, 70vw);
+        height: min(360px, 70vw);
+        bottom: -140px;
+        right: -80px;
+        background: radial-gradient(
+          circle,
+          rgba(227, 6, 19, 0.16) 0%,
+          transparent 72%
+        );
+        animation-delay: -5s;
+      }
+
+      @keyframes floatOrb {
+        0% {
+          transform: translateX(-50%) translateY(0) scale(1);
+        }
+        100% {
+          transform: translateX(-48%) translateY(22px) scale(1.06);
+        }
+      }
+
+      /* ==========================================================================
+       PAGE CONTAINER
+       ========================================================================== */
+      .page {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 520px;
+        margin: 0 auto;
+        padding: clamp(18px, 4vw, 32px) clamp(16px, 4vw, 24px) 44px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      /* ==========================================================================
+       TOP UTILITY BAR
+       ========================================================================== */
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        animation: fadeDown 0.6s var(--ease-spring) both;
+      }
+
+      .status-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 13px;
+        border-radius: var(--radius-full);
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        font-size: 0.76rem;
+        font-weight: 600;
+        letter-spacing: 0.03em;
+        color: var(--text-secondary);
+      }
+
+      .status-pill__dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--cfl-red);
+        box-shadow: 0 0 0 0 rgba(227, 6, 19, 0.7);
+        animation: pulseRed 2.2s infinite;
+      }
+
+      @keyframes pulseRed {
+        0% {
+          box-shadow: 0 0 0 0 rgba(227, 6, 19, 0.65);
+        }
+        70% {
+          box-shadow: 0 0 0 8px rgba(227, 6, 19, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(227, 6, 19, 0);
+        }
+      }
+
+      .topbar__actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .icon-btn {
+        width: 38px;
+        height: 38px;
+        border-radius: var(--radius-full);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        color: var(--text-primary);
+        transition:
+          transform 0.25s var(--ease-spring),
+          border-color 0.25s ease,
+          background-color 0.25s ease,
+          color 0.25s ease;
+      }
+
+      .icon-btn:hover {
+        transform: translateY(-2px);
+        border-color: var(--border-hover);
+        color: var(--cfl-red-bright);
+      }
+
+      .icon-btn:active {
+        transform: scale(0.94);
+      }
+
+      .icon-btn svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      /* ==========================================================================
+       PROFILE / HERO SECTION
+       ========================================================================== */
+      .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+        padding: 8px 4px 4px;
+        animation: fadeUp 0.65s var(--ease-spring) 0.06s both;
+      }
+
+      .logo-frame {
+        position: relative;
+        width: clamp(128px, 32vw, 152px);
+        height: clamp(128px, 32vw, 152px);
+        border-radius: 28px;
+        padding: 4px;
+        background: linear-gradient(
+          145deg,
+          var(--cfl-red) 0%,
+          rgba(255, 255, 255, 0.16) 50%,
+          var(--cfl-red-deep) 100%
+        );
+        box-shadow: var(--shadow-glow);
+        transition:
+          transform 0.45s var(--ease-spring),
+          box-shadow 0.45s var(--ease-spring);
+        transform-style: preserve-3d;
+      }
+
+      .logo-frame:hover {
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 20px 44px -8px rgba(227, 6, 19, 0.48);
+      }
+
+      .logo-frame__inner {
+        width: 100%;
+        height: 100%;
+        border-radius: 24px;
+        overflow: hidden;
+        background: #000000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .logo-frame__img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .logo-frame__badge {
+        position: absolute;
+        bottom: -8px;
+        right: -8px;
+        width: 34px;
+        height: 34px;
+        border-radius: 12px;
+        background: var(--cfl-red);
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 3px solid var(--bg-base);
+        box-shadow: 0 6px 14px rgba(227, 6, 19, 0.45);
+        transform: rotate(8deg);
+        transition: transform 0.3s var(--ease-spring);
+      }
+
+      .logo-frame:hover .logo-frame__badge {
+        transform: rotate(0deg) scale(1.08);
+      }
+
+      .hero__eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 6px;
+        font-family: var(--font-display);
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--cfl-red-bright);
+        background: var(--cfl-red-soft);
+        border: 1px solid rgba(227, 6, 19, 0.28);
+        padding: 5px 12px;
+        border-radius: var(--radius-full);
+      }
+
+      .hero__title {
+        font-family: var(--font-display);
+        font-size: clamp(1.45rem, 5vw, 1.8rem);
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        line-height: 1.15;
+        text-transform: uppercase;
+      }
+
+      .hero__subtitle {
+        max-width: 39ch;
+        font-size: clamp(0.88rem, 2.8vw, 0.96rem);
+        color: var(--text-secondary);
+        font-weight: 400;
+      }
+
+      /* Quick-jump social icon strip */
+      .quick-strip {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 4px;
+      }
+
+      .quick-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 7px 13px;
+        border-radius: var(--radius-full);
+        background: var(--bg-pill);
+        border: 1px solid var(--border-subtle);
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+        transition: all 0.25s var(--ease-spring);
+      }
+
+      .quick-chip:hover {
+        background: var(--cfl-red-soft);
+        border-color: var(--border-hover);
+        color: var(--text-primary);
+        transform: translateY(-2px);
+      }
+
+      .quick-chip svg {
+        width: 15px;
+        height: 15px;
+        flex-shrink: 0;
+      }
+
+      /* ==========================================================================
+       SECTION HEADINGS & LINK STACK
+       ========================================================================== */
+      .section {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        animation: fadeUp 0.65s var(--ease-spring) both;
+      }
+
+      .section--social {
+        animation-delay: 0.14s;
+      }
+
+      .section--admin {
+        animation-delay: 0.22s;
+      }
+
+      .section__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 4px;
+      }
+
+      .section__label {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-display);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+      }
+
+      .section__label::before {
+        content: "";
+        width: 10px;
+        height: 10px;
+        border-radius: 3px;
+        background: var(--cfl-red);
+        transform: rotate(45deg);
+        display: inline-block;
+      }
+
+      .section__hint {
+        font-size: 0.75rem;
+        color: var(--text-muted);
+        font-weight: 500;
+      }
+
+      .links-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      /* ==========================================================================
+       INTERACTIVE LINK CARDS
+       ========================================================================== */
+      .link-card {
+        --mouse-x: 50%;
+        --mouse-y: 50%;
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 16px;
+        border-radius: var(--radius-lg);
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        box-shadow: var(--shadow-card);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        overflow: hidden;
+        transition:
+          transform 0.3s var(--ease-spring),
+          border-color 0.3s ease,
+          background-color 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      /* Spotlight radial glow following pointer */
+      .link-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          260px circle at var(--mouse-x) var(--mouse-y),
+          rgba(227, 6, 19, 0.16),
+          transparent 70%
+        );
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        pointer-events: none;
+      }
+
+      /* Subtle crimson shimmer sweep on hover */
+      .link-card::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -120%;
+        width: 60%;
+        height: 100%;
+        background: linear-gradient(
+          105deg,
+          transparent 0%,
+          rgba(255, 255, 255, 0.06) 50%,
+          transparent 100%
+        );
+        transition: left 0.65s var(--ease-spring);
+        pointer-events: none;
+      }
+
+      .link-card:hover {
+        transform: translateY(-3px) scale(1.01);
+        background: var(--bg-card-hover);
+        border-color: var(--border-hover);
+        box-shadow: var(--shadow-glow);
+      }
+
+      .link-card:hover::before {
+        opacity: 1;
+      }
+
+      .link-card:hover::after {
+        left: 140%;
+      }
+
+      .link-card:active {
+        transform: scale(0.985);
+      }
+
+      .link-card__anchor {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex: 1;
+        min-width: 0;
+        position: relative;
+        z-index: 1;
+      }
+
+      .link-card__icon {
+        width: 48px;
+        height: 48px;
+        border-radius: var(--radius-md);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-primary);
+        transition:
+          transform 0.3s var(--ease-spring),
+          background-color 0.3s ease,
+          border-color 0.3s ease,
+          color 0.3s ease;
+      }
+
+      html[data-theme="light"] .link-card__icon {
+        background: rgba(15, 15, 18, 0.04);
+      }
+
+      .link-card:hover .link-card__icon {
+        transform: scale(1.06) rotate(-3deg);
+        border-color: rgba(227, 6, 19, 0.45);
+      }
+
+      .link-card__icon svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      /* Subtle brand accent on hover */
+      .link-card--ig:hover .link-card__icon {
+        background: linear-gradient(135deg, #f58529, #dd2a7b 55%, #8134af);
+        color: #ffffff;
+        border-color: transparent;
+      }
+
+      .link-card--tt:hover .link-card__icon {
+        background: #0f0f12;
+        color: #ffffff;
+        border-color: #fe2c55;
+        box-shadow:
+          -2px 0 0 #25f4ee,
+          2px 0 0 #fe2c55;
+      }
+
+      .link-card--fb:hover .link-card__icon {
+        background: #1877f2;
+        color: #ffffff;
+        border-color: transparent;
+      }
+
+      .link-card--wa .link-card__icon {
+        background: rgba(227, 6, 19, 0.12);
+        border-color: rgba(227, 6, 19, 0.28);
+        color: var(--cfl-red-bright);
+      }
+
+      .link-card--wa:hover .link-card__icon {
+        background: var(--cfl-red);
+        color: #ffffff;
+        border-color: transparent;
+      }
+
+      .link-card__body {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .link-card__top {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      .link-card__title {
+        font-family: var(--font-display);
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--text-primary);
+      }
+
+      .link-card__tag {
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        padding: 2px 8px;
+        border-radius: var(--radius-full);
+        background: var(--cfl-red-soft);
+        color: var(--cfl-red-bright);
+        border: 1px solid rgba(227, 6, 19, 0.25);
+      }
+
+      .link-card__tag--online {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        background: rgba(34, 197, 94, 0.12);
+        color: #4ade80;
+        border-color: rgba(34, 197, 94, 0.28);
+      }
+
+      html[data-theme="light"] .link-card__tag--online {
+        color: #15803d;
+        background: rgba(22, 163, 74, 0.12);
+      }
+
+      .link-card__tag--online::before {
+        content: "";
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: currentColor;
+      }
+
+      .link-card__desc {
+        font-size: 0.82rem;
+        color: var(--text-secondary);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .link-card__actions {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        position: relative;
+        z-index: 2;
+        flex-shrink: 0;
+      }
+
+      .copy-mini-btn {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg-pill);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-secondary);
+        transition: all 0.22s var(--ease-spring);
+      }
+
+      .copy-mini-btn:hover {
+        background: var(--cfl-red-soft);
+        border-color: var(--border-hover);
+        color: var(--text-primary);
+        transform: scale(1.06);
+      }
+
+      .copy-mini-btn svg {
+        width: 15px;
+        height: 15px;
+      }
+
+      .link-card__arrow {
+        width: 32px;
+        height: 32px;
+        border-radius: 10px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-muted);
+        transition:
+          transform 0.3s var(--ease-spring),
+          color 0.3s ease;
+      }
+
+      .link-card:hover .link-card__arrow {
+        transform: translateX(4px);
+        color: var(--cfl-red-bright);
+      }
+
+      .link-card__arrow svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      /* Ripple effect on click */
+      .ripple {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(227, 6, 19, 0.28);
+        transform: scale(0);
+        animation: rippleAnim 0.55s ease-out forwards;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      @keyframes rippleAnim {
+        to {
+          transform: scale(3.2);
+          opacity: 0;
+        }
+      }
+
+      /* ==========================================================================
+       FEATURED ADMIN WA HIGHLIGHT BANNER
+       ========================================================================== */
+      .wa-card-featured {
+        border-color: rgba(227, 6, 19, 0.28);
+        background: linear-gradient(
+          135deg,
+          rgba(227, 6, 19, 0.1) 0%,
+          var(--bg-card) 55%
+        );
+      }
+
+      /* ==========================================================================
+       STORE INFO BANNER
+       ========================================================================== */
+      .info-card {
+        padding: 16px 18px;
+        border-radius: var(--radius-lg);
+        background: var(--bg-elevated);
+        border: 1px dashed var(--border-subtle);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        animation: fadeUp 0.65s var(--ease-spring) 0.28s both;
+      }
+
+      .info-card__text {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .info-card__title {
+        font-family: var(--font-display);
+        font-size: 0.9rem;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .info-card__sub {
+        font-size: 0.79rem;
+        color: var(--text-secondary);
+      }
+
+      .info-card__cta {
+        flex-shrink: 0;
+        padding: 9px 14px;
+        border-radius: var(--radius-full);
+        background: var(--cfl-red);
+        color: #ffffff;
+        font-family: var(--font-display);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        box-shadow: 0 6px 18px rgba(227, 6, 19, 0.35);
+        transition:
+          transform 0.25s var(--ease-spring),
+          background-color 0.25s ease;
+      }
+
+      .info-card__cta:hover {
+        background: var(--cfl-red-bright);
+        transform: translateY(-2px);
+      }
+
+      /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+      .footer {
+        margin-top: 8px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-subtle);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+        color: var(--text-muted);
+        font-size: 0.76rem;
+        animation: fadeUp 0.65s var(--ease-spring) 0.34s both;
+      }
+
+      .footer__brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-display);
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--text-secondary);
+      }
+
+      .footer__diamond {
+        width: 14px;
+        height: 14px;
+        border-radius: 4px;
+        background: var(--cfl-red);
+        transform: rotate(45deg);
+        display: inline-block;
+      }
+
+      /* ==========================================================================
+       TOAST NOTIFICATION
+       ========================================================================== */
+      .toast {
+        position: fixed;
+        left: 50%;
+        bottom: 24px;
+        transform: translateX(-50%) translateY(20px);
+        padding: 11px 18px;
+        border-radius: var(--radius-full);
+        background: #141418;
+        color: #ffffff;
+        border: 1px solid rgba(227, 6, 19, 0.45);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+        font-size: 0.83rem;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 50;
+        transition:
+          opacity 0.28s ease,
+          transform 0.28s var(--ease-spring);
+      }
+
+      .toast.is-visible {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+
+      .toast__dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--cfl-red-bright);
+      }
+
+      /* ==========================================================================
+       MODAL (QUICK CHAT TEMPLATE SELECTOR)
+       ========================================================================== */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.68);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        z-index: 60;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s ease;
+      }
+
+      .modal-backdrop.is-open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .modal {
+        width: 100%;
+        max-width: 420px;
+        border-radius: var(--radius-xl);
+        background: #111115;
+        color: #ffffff;
+        border: 1px solid rgba(227, 6, 19, 0.35);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        transform: translateY(14px) scale(0.97);
+        transition: transform 0.3s var(--ease-spring);
+      }
+
+      html[data-theme="light"] .modal {
+        background: #ffffff;
+        color: #0d0d10;
+      }
+
+      .modal-backdrop.is-open .modal {
+        transform: translateY(0) scale(1);
+      }
+
+      .modal__head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .modal__title {
+        font-family: var(--font-display);
+        font-size: 1.08rem;
+        font-weight: 700;
+      }
+
+      .modal__desc {
+        font-size: 0.84rem;
+        color: var(--text-secondary);
+      }
+
+      .modal__options {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .topic-btn {
+        width: 100%;
+        text-align: left;
+        padding: 11px 14px;
+        border-radius: var(--radius-md);
+        background: var(--bg-pill);
+        border: 1px solid var(--border-subtle);
+        font-size: 0.85rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        transition: all 0.2s ease;
+      }
+
+      .topic-btn:hover {
+        border-color: var(--border-hover);
+        background: var(--cfl-red-soft);
+      }
+
+      .topic-btn span {
+        color: var(--cfl-red-bright);
+        font-size: 0.78rem;
+      }
+
+      /* ==========================================================================
+       KEYFRAMES & RESPONSIVE MEDIA QUERIES
+       ========================================================================== */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeDown {
+        from {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Small mobile screens (< 390px) */
+      @media (max-width: 389px) {
+        .link-card {
+          padding: 12px;
+          gap: 11px;
+        }
+
+        .link-card__icon {
+          width: 42px;
+          height: 42px;
+        }
+
+        .link-card__title {
+          font-size: 0.94rem;
+        }
+
+        .info-card {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .info-card__cta {
+          width: 100%;
+          text-align: center;
+        }
+      }
+
+      /* Tablet & Desktop enhancements */
+      @media (min-width: 768px) {
+        .page {
+          padding-top: 42px;
+          padding-bottom: 56px;
+          gap: 26px;
+        }
+
+        .link-card {
+          padding: 16px 18px;
+        }
+      }
+
+      /* Focus visibility for keyboard navigation */
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--cfl-red-bright);
+        outline-offset: 3px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Ambient Background -->
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop__grid"></div>
+      <div class="backdrop__orb backdrop__orb--top"></div>
+      <div class="backdrop__orb backdrop__orb--bottom"></div>
+    </div>
+
+    <main class="page">
+      <!-- Top Utility Bar -->
+      <header class="topbar">
+        <div class="status-pill" aria-label="Status toko">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span>Official Store • Lombok</span>
+        </div>
+
+        <div class="topbar__actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="themeToggleBtn"
+            aria-label="Ganti tema tampilan"
+            title="Ganti Tema (Gelap / Terang)"
+          >
+            <svg
+              id="themeIconSun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="display: none"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+              ></path>
+            </svg>
+            <svg
+              id="themeIconMoon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn"
+            id="sharePageBtn"
+            aria-label="Bagikan halaman linktree"
+            title="Bagikan / Salin Link"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Brand Hero -->
+      <section class="hero" aria-label="Profil Central Fashion Lombok">
+        <div class="logo-frame" id="logoTilt">
+          <div class="logo-frame__inner">
+            <img
+              src="assets/logo.jpg"
+              alt="Logo Central Fashion Lombok"
+              class="logo-frame__img"
+            />
+          </div>
+          <span
+            class="logo-frame__badge"
+            title="Verified Fashion Store"
+            aria-hidden="true"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+        </div>
+
+        <span class="hero__eyebrow">CFL Official Linktree </span>
+        <h1 class="hero__title">Central Fashion Lombok</h1>
+        <p class="hero__subtitle">
+          Kurasi fashion terkini untuk gaya harian &amp; momen spesialmu. Update
+          koleksi terbaru, inspirasi OOTD, dan pemesanan cepat langsung via
+          Admin.
+        </p>
+
+        <!-- Quick Social Pills -->
+        <nav class="quick-strip" aria-label="Akses cepat media sosial">
+          <a
+            class="quick-chip"
+            data-link-key="instagram"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+          </a>
+          <a
+            class="quick-chip"
+            data-link-key="tiktok"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.87a8.16 8.16 0 0 0 4.76 1.52v-3.4a4.85 4.85 0 0 1-1-.3z"
+              />
+            </svg>
+            <span>TikTok</span>
+          </a>
+          <a
+            class="quick-chip"
+            data-link-key="facebook"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"
+              />
+            </svg>
+            <span>Facebook</span>
+          </a>
+        </nav>
+      </section>
+
+      <!-- Section 1: Social Media -->
+      <section class="section section--social" aria-labelledby="social-heading">
+        <div class="section__header">
+          <h2 class="section__label" id="social-heading">Media Sosial</h2>
+          <span class="section__hint">Lookbook &amp; Promo</span>
+        </div>
+
+        <div class="links-stack">
+          <!-- Instagram -->
+          <article class="link-card link-card--ig" data-spotlight>
+            <a
+              class="link-card__anchor"
+              data-link-key="instagram"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="link-card__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path
+                    d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                  ></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+              </div>
+              <div class="link-card__body">
+                <div class="link-card__top">
+                  <span class="link-card__title">Instagram</span>
+                  <span class="link-card__tag">New Arrival</span>
+                </div>
+                <p class="link-card__desc" data-handle-key="instagram">
+                  @centralfashionlombok • Katalog &amp; OOTD harian
+                </p>
+              </div>
+            </a>
+            <div class="link-card__actions">
+              <span class="link-card__arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- TikTok -->
+          <article class="link-card link-card--tt" data-spotlight>
+            <a
+              class="link-card__anchor"
+              data-link-key="tiktok"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="link-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.87a8.16 8.16 0 0 0 4.76 1.52v-3.4a4.85 4.85 0 0 1-1-.3z"
+                  />
+                </svg>
+              </div>
+              <div class="link-card__body">
+                <div class="link-card__top">
+                  <span class="link-card__title">TikTok</span>
+                  <span class="link-card__tag">Live &amp; Styling</span>
+                </div>
+                <p class="link-card__desc" data-handle-key="tiktok">
+                  @centralfashionlombok • Video haul &amp; mix and match
+                </p>
+              </div>
+            </a>
+            <div class="link-card__actions">
+              <span class="link-card__arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- Facebook -->
+          <article class="link-card link-card--fb" data-spotlight>
+            <a
+              class="link-card__anchor"
+              data-link-key="facebook"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="link-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"
+                  />
+                </svg>
+              </div>
+              <div class="link-card__body">
+                <div class="link-card__top">
+                  <span class="link-card__title">Facebook</span>
+                </div>
+                <p class="link-card__desc" data-handle-key="facebook">
+                  Central Fashion Lombok • Info promo &amp; update toko
+                </p>
+              </div>
+            </a>
+            <div class="link-card__actions">
+              <span class="link-card__arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: WhatsApp Admins -->
+      <section class="section section--admin" aria-labelledby="admin-heading">
+        <div class="section__header">
+          <h2 class="section__label" id="admin-heading">
+            Order &amp; Konsultasi WA
+          </h2>
+          <span class="section__hint">Fast Response</span>
+        </div>
+
+        <div class="links-stack">
+          <!-- Admin WA 1 -->
+          <article
+            class="link-card link-card--wa wa-card-featured"
+            data-spotlight
+          >
+            <a
+              class="link-card__anchor"
+              data-link-key="wa1"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="link-card__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  ></path>
+                </svg>
+              </div>
+              <div class="link-card__body">
+                <div class="link-card__top">
+                  <span class="link-card__title">Admin WhatsApp 1</span>
+                  <span class="link-card__tag link-card__tag--online"
+                    >Online</span
+                  >
+                </div>
+                <p class="link-card__desc" data-handle-key="wa1">
+                  Order Eceran, Cek Stok &amp; Ukuran
+                </p>
+              </div>
+            </a>
+            <div class="link-card__actions">
+              <button
+                type="button"
+                class="copy-mini-btn"
+                data-copy-wa="wa1"
+                aria-label="Salin nomor Admin WA 1"
+                title="Salin Nomor Admin WA 1"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path
+                    d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+                  ></path>
+                </svg>
+              </button>
+              <span class="link-card__arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- Admin WA 2 -->
+          <article class="link-card link-card--wa" data-spotlight>
+            <a
+              class="link-card__anchor"
+              data-link-key="wa2"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="link-card__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  ></path>
+                </svg>
+              </div>
+              <div class="link-card__body">
+                <div class="link-card__top">
+                  <span class="link-card__title">Admin WhatsApp 2</span>
+                  <span class="link-card__tag link-card__tag--online"
+                    >Online</span
+                  >
+                </div>
+                <p class="link-card__desc" data-handle-key="wa2">
+                  Grosir, Reseller &amp; Pengiriman
+                </p>
+              </div>
+            </a>
+            <div class="link-card__actions">
+              <button
+                type="button"
+                class="copy-mini-btn"
+                data-copy-wa="wa2"
+                aria-label="Salin nomor Admin WA 2"
+                title="Salin Nomor Admin WA 2"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path
+                    d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+                  ></path>
+                </svg>
+              </button>
+              <span class="link-card__arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Interactive Quick Chat Assistant Banner -->
+      <aside class="info-card" aria-label="Bantuan pilih keperluan chat">
+        <div class="info-card__text">
+          <p class="info-card__title">Mau tanya stok atau order cepat?</p>
+          <p class="info-card__sub">
+            Pilih topik pesan otomatis agar langsung terhubung ke Admin.
+          </p>
+        </div>
+        <button type="button" class="info-card__cta" id="openQuickChatBtn">
+          Chat Cepat
+        </button>
+      </aside>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer__brand">
+          <span class="footer__diamond" aria-hidden="true"></span>
+          <span>Central Fashion Lombok</span>
+        </div>
+        <p>
+          &copy; <span id="yearNow">2026</span> Central Fashion Lombok. All
+          rights reserved.
+        </p>
+      </footer>
+    </main>
+
+    <!-- Quick Chat Modal -->
+    <div
+      class="modal-backdrop"
+      id="quickChatModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal">
+        <div class="modal__head">
+          <h3 class="modal__title" id="modalTitle">
+            Pilih Topik Chat WhatsApp
+          </h3>
+          <button
+            type="button"
+            class="icon-btn"
+            id="closeQuickChatBtn"
+            aria-label="Tutup modal"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <p class="modal__desc">
+          Klik topik di bawah untuk membuka WhatsApp dengan template pesan siap
+          kirim:
+        </p>
+        <div class="modal__options">
+          <button
+            type="button"
+            class="topic-btn"
+            data-topic-admin="wa1"
+            data-topic-msg="Halo Admin 1 Central Fashion Lombok, saya ingin tanya ketersediaan stok & ukuran produk terbaru."
+          >
+            Cek Stok &amp; Ukuran <span>Admin WA 1 &rarr;</span>
+          </button>
+          <button
+            type="button"
+            class="topic-btn"
+            data-topic-admin="wa1"
+            data-topic-msg="Halo Admin 1 Central Fashion Lombok, saya mau order produk fashion yang ada di Instagram/TikTok."
+          >
+            Order Koleksi Terbaru <span>Admin WA 1 &rarr;</span>
+          </button>
+          <button
+            type="button"
+            class="topic-btn"
+            data-topic-admin="wa2"
+            data-topic-msg="Halo Admin 2 Central Fashion Lombok, saya tertarik info pembelian grosir / reseller."
+          >
+            Info Grosir &amp; Reseller <span>Admin WA 2 &rarr;</span>
+          </button>
+          <button
+            type="button"
+            class="topic-btn"
+            data-topic-admin="wa2"
+            data-topic-msg="Halo Admin 2 Central Fashion Lombok, saya ingin cek ongkir atau status pengiriman pesanan saya."
+          >
+            Cek Pengiriman &amp; Ongkir <span>Admin WA 2 &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <span class="toast__dot" aria-hidden="true"></span>
+      <span id="toastText">Tersalin ke clipboard</span>
+    </div>
+
+    <script>
+      /* ==========================================================================
+       KONFIGURASI LINK CENTRAL FASHION LOMBOK
+       Silakan ubah URL media sosial dan nomor WhatsApp di bawah ini sesuai akun asli.
+       Format nomor WhatsApp wajib pakai kode negara tanpa tanda + (contoh: 6281234567890)
+       ========================================================================== */
+      const CFL_CONFIG = {
+        instagram: {
+          url: "https://www.instagram.com/centralfashionlombok/",
+          subtitle: "@centralfashionlombok • Katalog & OOTD harian",
+        },
+        tiktok: {
+          url: "https://www.tiktok.com/@central.fashion.l",
+          subtitle: "@centralfashionlombok • Video haul & mix and match",
+        },
+        facebook: {
+          url: "https://www.facebook.com/profile.php?id=61597581492821",
+          subtitle: "Central Fashion Lombok • Info promo & update toko",
+        },
+        wa1: {
+          phone: "+62 877-8912-4049", // Ganti dengan nomor Admin WA 1
+          displayPhone: "0877-8912-4049",
+          subtitle: "Order Eceran, Cek Stok & Ukuran",
+          defaultMessage:
+            "Halo Admin 1 Central Fashion Lombok, saya ingin bertanya tentang koleksi fashion.",
+        },
+        wa2: {
+          phone: "+62 819-2769-3628", // Ganti dengan nomor Admin WA 2
+          displayPhone: "0819-2769-3628",
+          subtitle: "Order Eceran, Cek Stok & Ukuran",
+          defaultMessage:
+            "Halo Admin 2 Central Fashion Lombok, saya ingin bertanya tentang koleksi fashion",
+        },
+      };
+
+      function buildWhatsAppUrl(phone, message) {
+        const cleanPhone = String(phone).replace(/\D/g, "");
+        const text = encodeURIComponent(message || "");
+        return `https://wa.me/${cleanPhone}?text=${text}`;
+      }
+
+      // Hydrate all links and descriptions from CFL_CONFIG
+      function hydrateLinks() {
+        document.querySelectorAll("[data-link-key]").forEach((el) => {
+          const key = el.getAttribute("data-link-key");
+          const cfg = CFL_CONFIG[key];
+          if (!cfg) return;
+
+          if (key === "wa1" || key === "wa2") {
+            el.setAttribute(
+              "href",
+              buildWhatsAppUrl(cfg.phone, cfg.defaultMessage),
+            );
+          } else {
+            el.setAttribute("href", cfg.url);
+          }
+        });
+
+        document.querySelectorAll("[data-handle-key]").forEach((el) => {
+          const key = el.getAttribute("data-handle-key");
+          const cfg = CFL_CONFIG[key];
+          if (!cfg) return;
+
+          if (key === "wa1" || key === "wa2") {
+            el.textContent = `${cfg.subtitle} • ${cfg.displayPhone}`;
+          } else {
+            el.textContent = cfg.subtitle;
+          }
+        });
+      }
+
+      // Toast helper
+      const toastEl = document.getElementById("toast");
+      const toastTextEl = document.getElementById("toastText");
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastTextEl.textContent = message;
+        toastEl.classList.add("is-visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove("is-visible");
+        }, 2400);
+      }
+
+      async function copyToClipboard(text, successMsg) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const temp = document.createElement("textarea");
+            temp.value = text;
+            temp.style.position = "fixed";
+            temp.style.opacity = "0";
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand("copy");
+            document.body.removeChild(temp);
+          }
+          showToast(successMsg);
+        } catch {
+          showToast("Gagal menyalin otomatis");
+        }
+      }
+
+      // Copy Admin WA numbers
+      document.querySelectorAll("[data-copy-wa]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const key = btn.getAttribute("data-copy-wa");
+          const cfg = CFL_CONFIG[key];
+          if (!cfg) return;
+          const label = key === "wa1" ? "Admin WA 1" : "Admin WA 2";
+          copyToClipboard(
+            cfg.displayPhone,
+            `Nomor ${label} (${cfg.displayPhone}) tersalin`,
+          );
+        });
+      });
+
+      // Share / Copy Page URL
+      document
+        .getElementById("sharePageBtn")
+        .addEventListener("click", async () => {
+          const shareData = {
+            title: "Central Fashion Lombok — Official Links",
+            text: "Kunjungi media sosial & hubungi Admin Central Fashion Lombok di sini:",
+            url: window.location.href,
+          };
+
+          if (navigator.share) {
+            try {
+              await navigator.share(shareData);
+              return;
+            } catch (err) {
+              if (err && err.name === "AbortError") return;
+            }
+          }
+          copyToClipboard(
+            window.location.href,
+            "Link halaman berhasil disalin",
+          );
+        });
+
+      // Theme Toggle (Dark Signature <-> Editorial Light)
+      const htmlEl = document.documentElement;
+      const themeToggleBtn = document.getElementById("themeToggleBtn");
+      const sunIcon = document.getElementById("themeIconSun");
+      const moonIcon = document.getElementById("themeIconMoon");
+
+      function applyTheme(theme) {
+        htmlEl.setAttribute("data-theme", theme);
+        const isLight = theme === "light";
+        sunIcon.style.display = isLight ? "block" : "none";
+        moonIcon.style.display = isLight ? "none" : "block";
+        const metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) {
+          metaTheme.setAttribute("content", isLight ? "#f7f5f4" : "#070709");
+        }
+      }
+
+      const savedTheme = localStorage.getItem("cfl_theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        applyTheme(savedTheme);
+      }
+
+      themeToggleBtn.addEventListener("click", () => {
+        const next =
+          htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+        localStorage.setItem("cfl_theme", next);
+        showToast(
+          next === "light" ? "Tema Terang aktif" : "Tema Gelap (Logo) aktif",
+        );
+      });
+
+      // Spotlight cursor tracking & click ripple on cards
+      document.querySelectorAll("[data-spotlight]").forEach((card) => {
+        card.addEventListener("pointermove", (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          card.style.setProperty("--mouse-x", `${x}px`);
+          card.style.setProperty("--mouse-y", `${y}px`);
+        });
+
+        card.addEventListener("pointerdown", (e) => {
+          if (e.target.closest(".copy-mini-btn")) return;
+          const rect = card.getBoundingClientRect();
+          const size = Math.max(rect.width, rect.height);
+          const ripple = document.createElement("span");
+          ripple.className = "ripple";
+          ripple.style.width = `${size}px`;
+          ripple.style.height = `${size}px`;
+          ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
+          ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
+          card.appendChild(ripple);
+          ripple.addEventListener("animationend", () => ripple.remove(), {
+            once: true,
+          });
+        });
+      });
+
+      // Subtle 3D tilt on logo frame (desktop pointer)
+      const logoTilt = document.getElementById("logoTilt");
+      if (logoTilt && window.matchMedia("(pointer: fine)").matches) {
+        logoTilt.addEventListener("pointermove", (e) => {
+          const rect = logoTilt.getBoundingClientRect();
+          const dx = (e.clientX - rect.left) / rect.width - 0.5;
+          const dy = (e.clientY - rect.top) / rect.height - 0.5;
+          logoTilt.style.transform = `perspective(600px) rotateX(${(-dy * 10).toFixed(2)}deg) rotateY(${(dx * 10).toFixed(2)}deg) translateY(-4px) scale(1.02)`;
+        });
+        logoTilt.addEventListener("pointerleave", () => {
+          logoTilt.style.transform = "";
+        });
+      }
+
+      // Quick Chat Modal
+      const quickChatModal = document.getElementById("quickChatModal");
+      const openQuickChatBtn = document.getElementById("openQuickChatBtn");
+      const closeQuickChatBtn = document.getElementById("closeQuickChatBtn");
+
+      function setModalOpen(open) {
+        quickChatModal.classList.toggle("is-open", open);
+        quickChatModal.setAttribute("aria-hidden", String(!open));
+      }
+
+      openQuickChatBtn.addEventListener("click", () => setModalOpen(true));
+      closeQuickChatBtn.addEventListener("click", () => setModalOpen(false));
+      quickChatModal.addEventListener("click", (e) => {
+        if (e.target === quickChatModal) setModalOpen(false);
+      });
+      document.addEventListener("keydown", (e) => {
+        if (
+          e.key === "Escape" &&
+          quickChatModal.classList.contains("is-open")
+        ) {
+          setModalOpen(false);
+        }
+      });
+
+      document.querySelectorAll("[data-topic-admin]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const adminKey = btn.getAttribute("data-topic-admin");
+          const msg = btn.getAttribute("data-topic-msg");
+          const cfg = CFL_CONFIG[adminKey];
+          if (!cfg) return;
+          setModalOpen(false);
+          window.open(
+            buildWhatsAppUrl(cfg.phone, msg),
+            "_blank",
+            "noopener,noreferrer",
+          );
+        });
+      });
+
+      // Dynamic footer year
+      document.getElementById("yearNow").textContent = new Date().getFullYear();
+
+      // Initialize links
+      hydrateLinks();
+    </script>
+  </body>
+</html>
