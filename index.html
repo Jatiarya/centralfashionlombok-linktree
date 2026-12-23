@@ -473,6 +473,10 @@
         animation-delay: 0.22s;
       }
 
+      .section--location {
+        animation-delay: 0.26s;
+      }
+
       .section__header {
         display: flex;
         align-items: center;
@@ -662,6 +666,18 @@
       }
 
       .link-card--wa:hover .link-card__icon {
+        background: var(--cfl-red);
+        color: #ffffff;
+        border-color: transparent;
+      }
+
+      .link-card--maps .link-card__icon {
+        background: rgba(227, 6, 19, 0.12);
+        border-color: rgba(227, 6, 19, 0.28);
+        color: var(--cfl-red-bright);
+      }
+
+      .link-card--maps:hover .link-card__icon {
         background: var(--cfl-red);
         color: #ffffff;
         border-color: transparent;
@@ -1296,6 +1312,26 @@
             </svg>
             <span>Facebook</span>
           </a>
+          <a
+            class="quick-chip"
+            data-link-key="maps"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Lokasi</span>
+          </a>
         </nav>
       </section>
 
@@ -1607,6 +1643,90 @@
         </div>
       </section>
 
+      <!-- Section 3: Store Location (Google Maps) -->
+      <section
+        class="section section--location"
+        aria-labelledby="location-heading"
+      >
+        <div class="section__header">
+          <h2 class="section__label" id="location-heading">Lokasi Toko</h2>
+          <span class="section__hint">Google Maps</span>
+        </div>
+
+        <div class="links-stack">
+          <article class="link-card link-card--maps" data-spotlight>
+            <a
+              class="link-card__anchor"
+              data-link-key="maps"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="link-card__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="link-card__body">
+                <div class="link-card__top">
+                  <span class="link-card__title">Buka Google Maps</span>
+                  <span class="link-card__tag">Rute Toko</span>
+                </div>
+                <p class="link-card__desc" data-handle-key="maps">
+                  Central Fashion Lombok • Petunjuk arah langsung
+                </p>
+              </div>
+            </a>
+            <div class="link-card__actions">
+              <button
+                type="button"
+                class="copy-mini-btn"
+                data-copy-maps
+                aria-label="Salin link Google Maps lokasi toko"
+                title="Salin Link Maps"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path
+                    d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+                  ></path>
+                </svg>
+              </button>
+              <span class="link-card__arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <!-- Interactive Quick Chat Assistant Banner -->
       <aside class="info-card" aria-label="Bantuan pilih keperluan chat">
         <div class="info-card__text">
@@ -1746,6 +1866,10 @@
           defaultMessage:
             "Halo Admin 2 Central Fashion Lombok, saya ingin bertanya tentang koleksi fashion",
         },
+        maps: {
+          url: "https://maps.app.goo.gl/UgqDqEmdN3Vha7Qt7", // Ganti dengan link share Google Maps toko Anda
+          subtitle: "Central Fashion Lombok • Petunjuk arah langsung",
+        },
       };
 
       function buildWhatsAppUrl(phone, message) {
@@ -1830,6 +1954,18 @@
           copyToClipboard(
             cfg.displayPhone,
             `Nomor ${label} (${cfg.displayPhone}) tersalin`,
+          );
+        });
+      });
+
+      // Copy Google Maps location link
+      document.querySelectorAll("[data-copy-maps]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          copyToClipboard(
+            CFL_CONFIG.maps.url,
+            "Link lokasi Google Maps tersalin",
           );
         });
       });
